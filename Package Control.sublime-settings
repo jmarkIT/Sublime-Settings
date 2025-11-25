@@ -1,0 +1,21 @@
+{
+	"bootstrapped": true,
+	"installed_packages":
+	[
+		"Gomod",
+		"JsPrettier",
+		"LSP",
+		"LSP-bash",
+		"LSP-gopls",
+		"LSP-json",
+		"LSP-pylsp",
+		"LSP-ruff",
+		"Package Control",
+		"SublimeLinter-shellcheck",
+		"Terminus",
+		"Terraform",
+	],
+	"in_process_packages":
+	[
+	],
+}
